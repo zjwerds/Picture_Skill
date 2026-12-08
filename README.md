@@ -25,6 +25,7 @@ AI 视觉与海报创作 Agent Skills 仓库（兼容 Antigravity、Claude Code�
   - `01-commercial-luxury.md`（商业奢华） · `02-lifestyle-atmospheric.md`（生活方式） · `03-eastern-global-heritage.md`（东方非遗） · `04-fine-art-painting.md`（纯艺绘画） · `05-printmaking-ephemera.md`（版画票据） · `06-cinema-photography.md`（电影胶片） · `07-tactile-craft-3d.md`（实体手作 3D） · `08-surreal-optical-space.md`（超现实光学） · `09-retro-subculture-tech.md`（复古赛博） · `10-illustration-pop-niche.md`（插画波普） · `11-unconventional-optics-media.md`（仪器视角与功能载体黑马） · `12-cult-craft-subversion.md`（冷门绝技与反讨好美学） · `13-oriental-luxury-craft.md`（东方隐奢材质：金缮/螺钿/衍纸/琉璃/宋锦） · `14-avantgarde-graphic-print.md`（先锋平面与手绘谱系：构成主义/欧普/莫比乌斯/清线/粉彩） · `15-experimental-photo-models.md`（实验光学与模型摄影：柯达红外/胶片印样/Knolling/建筑模型/棱镜/K-Pop）
 - **机位、镜头焦段与空间位置关系系统（`references/camera-and-staging.md`）**：系统化定义 10 种机位仰俯角（虫视、荷兰角、过肩、窥视框中框等）+ 10 种光学焦段（8mm 鱼眼、14mm 超广、85mm f/1.4、200mm 长焦压缩、双焦点分镜 Split Diopter）+ 三层前景/中景/背景空间坐标公式。
 - **动态 Pose 与生命感调度（`references/pose-and-staging.md`）**：严格区分身份锁定与动作重构，内置 30 种生动动作，拒绝呆板证件照。
+- **15 分册字体五维同源融合（`references/layout-and-typography.md`，根治「贴片字」）**：将文字强制绑定为画面的物理组成部分——精确规定字形骨架、同源物理材质肌理（油墨渗纸/盲压凹印/奶油裱花/螺钿镶嵌/电影颗粒光晕）、画面取色墨色与光影遮挡，杜绝现代系统黑体硬贴在古风、胶片或手绘画面上的违和感。
 - **完全引擎无关 & 字体一体生成**：适配 Gemini / Nano Banana、GPT Image、即梦 Seedream、通义万相 Qwen-Image、Midjourney、Flux 等任意模型。
 
 ---
