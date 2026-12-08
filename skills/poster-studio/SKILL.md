@@ -5,11 +5,11 @@ description: >-
   (商品海报/电商主图/促销KV), portraits and people (人物海报/嘉宾/KOL/写真/影视风),
   and general objects or scenes (潮玩/美食/文创/数码/宠物/活动宣发/社媒封面). Use
   whenever the user asks to design, generate, or refine a poster from scratch or from
-  reference photos, where the model first proposes up to 3 distinct creative concepts
-  across a bold spectrum (commercial craft, unexpected medium shift, and wildcard
-  subversion) combining 24 layout engines, 150 tiered styles, 30 dynamic poses, and
-  cinematic camera/lens spatial staging before generating strictly ONE high-craft
-  poster with integrated typography.
+  reference photos, where the model autonomously decides camera/lens, spatial staging,
+  pose, lighting, and defaults while letting the user confirm only up to 3 key creative
+  directions across a bold spectrum (commercial craft, unexpected medium shift, and
+  wildcard subversion) before generating strictly ONE high-craft poster with integrated
+  typography.
 ---
 
 # Poster Studio
@@ -22,20 +22,21 @@ An **engine-agnostic**, 5D prompt-centric poster studio: **24 Creative Engines �
 2. **TURN 2 = STRICTLY ONE (1) IMAGE**: After user picks `1` / `2` / `3`, call image generation **once** for **1** poster using ONLY the user's original reference photo (never a previous draft). Allow at most 1 silent retry ONLY for fatal defects (wrong/garbled main title or broken subject identity).
 3. **SILENT DELIVERY (交付即闭嘴)**: After delivering the final poster (or prompt if prompt-only), output at most **1 compact metadata line** (`风格：...｜创意：...｜机位：...｜比例：...`) and **STOP**. **STRICTLY FORBIDDEN** to add `"下一步建议"`, `"你可以继续..."`, `"要不要换比例/改文案"`, bulleted follow-up menus, or design essays.
 4. **TOKEN HYGIENE**: In Turn 1 read ONLY Tier-1 `creative-concepts.md` + `style-matrix.md` (ZERO Tier-2 packs). In Turn 2 read ONLY the **1** chosen pack under `references/styles/` + `pose-and-staging.md` + `camera-and-staging.md` + `prompt-engineering.md`.
+5. **SMART AUTONOMY (模型全权自决，只留重点确认)**: Autonomously decide **all** technical and art-direction details without asking the user or dumping specs in Turn 1: camera angle, focal length/lens, 3-layer spatial staging, subject pose, lighting, color palette, typography pairing, tactile materials, plus smart defaults for aspect ratio (`3:4` unless platform/context says otherwise) and Hero Title (if omitted). **STRICTLY FORBIDDEN** to interrogate the user with multi-question forms (never ask for lens, lighting, palette, pose, or font). Turn 1 exposes ONLY max 3 high-impact creative directions (1–2 plain visual sentences each, zero technical jargon) plus 1 compact default-override footer line (`默认主标题 + 默认比例`).
 
 ---
 
 ## Workflow
 
 ### Turn 1: Recognize & Propose (NO IMAGE CALLS)
-1. Classify `product` / `portrait` / `object` / `concept` and target ratio from [references/platform-specs.md](./references/platform-specs.md) (default `3:4`). If reference photo(s) exist, inspect via `read_file` to lock defining traits.
-2. Distill copy into **1 punchy Hero Title** (`2–6` Chinese chars or `1–3` English words) + optional short `Subtitle` (avoid prohibited Chinese ad-law absolutes `最/第一/唯一/国家级`).
+1. Classify `product` / `portrait` / `object` / `concept` and auto-pick the target ratio from [references/platform-specs.md](./references/platform-specs.md) (default `3:4`). Never stop to ask the user for ratio or specs. If reference photo(s) exist, inspect via `read_file` to lock defining traits.
+2. Auto-distill copy into **1 punchy Hero Title** (`2–6` Chinese chars or `1–3` English words) + optional short `Subtitle` whenever omitted (avoid prohibited Chinese ad-law absolutes `最/第一/唯一/国家级`).
 3. Read **ONLY** [references/creative-concepts.md](./references/creative-concepts.md) and [references/style-matrix.md](./references/style-matrix.md).
-4. Present **at most 3 distinct proposals** across 3 different Creative Families × 3 different Style Packs × 3 different Alive Poses & Camera Angles:
+4. Internally map 3 distinct Creative Families × 3 Style Packs × 3 Alive Poses & Camera Angles, but present each option to the user in **1–2 concise, plain visual sentences** (focus purely on the visual concept and aesthetic vibe — keep lens mm, f-stop, internal IDs, and spatial coordinates silent until Turn 2):
    - `方案 1（商业稳准狠）` — Elevated commercial craft + strong creative mechanic.
    - `方案 2（跨媒介惊喜）` — Unexpected shift into tactile, printmaking, painting, or heritage medium.
    - `方案 3（大胆野路子黑马）` — Deliberately subversive wildcard (actively pull from Packs `11`–`15` or wild twists).
-5. End with `回复 1 / 2 / 3 确认后直接出图。` and **STOP**. *(Fast-Track Skip: only if user explicitly specified style/concept AND requested immediate generation, jump straight to Turn 2.)*
+5. End with `默认主标题：「<自动提炼或用户给定标题>」｜比例：<默认比例>（镜头、机位、构图、姿态与光影由我自动匹配；回复 1 / 2 / 3 直接出图，如需改标题或比例可顺带说明）` and **STOP**. *(Fast-Track Skip: only if user explicitly specified style/concept AND requested immediate generation, jump straight to Turn 2.)*
 
 ### Turn 2: Load 1 Pack, Craft Clean Prose Prompt & Generate 1 Image
 1. Read **ONLY** the 1 chosen pack under `references/styles/`, plus [references/pose-and-staging.md](./references/pose-and-staging.md), [references/camera-and-staging.md](./references/camera-and-staging.md), and [references/prompt-engineering.md](./references/prompt-engineering.md) (and `subject-playbooks.md` / `layout-and-typography.md` only if needed).
