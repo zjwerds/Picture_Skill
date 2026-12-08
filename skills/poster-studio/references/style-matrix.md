@@ -1,29 +1,29 @@
-# Aesthetic Style Master Index (100 Styles — Tier-1 Anti-Homogenization Router)
+# Aesthetic Style Master Index (120 Styles — Tier-1 Bold Spectrum Router)
 
-> **Token Hygiene & Anti-Homogenization Protocol**:
-> 1. **Break Mode Collapse**: Never default mechanically to `minimal-luxury` or `editorial-magazine` for every prompt. Actively diversify across **visual mediums** (Photography / Printmaking / Painting / Heritage / Cinema / Tactile Craft / Optical 3D / Retro Subculture / Illustration) so posters feel fresh and memorable.
-> 2. **Lazy Load**: Pick 1 Primary Style ID (+ optional 30% accent) below, then read **ONLY** its single matching pack file under `references/styles/`. Never load multiple unrelated packs.
+> **Bold Spectrum & Lazy-Load Protocol**:
+> 1. **Break Mode Collapse**: Never default mechanically to `minimal-luxury` or `editorial-magazine`. Every 3-choice proposal MUST span a Bold Spectrum: **Option 1 (Commercial Craft)** + **Option 2 (Unexpected Medium Shift)** + **Option 3 (Wildcard Subversion from Packs 11–12 or wild twist)**.
+> 2. **Lazy Load**: Pick 1 Style ID below, then read **ONLY** its single matching pack under `references/styles/`. Never load multiple packs.
 
 ---
 
 ## Part 1: Multi-Medium Diversity Router
 
-| Subject / Domain | Diverse Candidate Styles Across Distinct Mediums (Avoid Repeating the Same Pack) |
+| Subject / Domain | Commercial, Cross-Medium & Wildcard Candidate Styles (Span Multiple Packs) |
 | :--- | :--- |
-| **Luxury / Perfume / Skincare / Jewelry** | `minimal-luxury` (01) · `glassmorphism-refraction` (08) · `art-deco-glamour` (04) · `cyanotype-blueprint-photo` (05) · `botanical-herbarium-plate` (04) · `underwater-caustic-dream` (08) · `luxury-apothecary-label` (01) |
-| **Fashion / Beauty / KOL Portraits** | `editorial-magazine` (01) · `hk-90s-neon-retro` (06) · `direct-flash-paparazzi` (06) · `wes-anderson-symmetry` (06) · `torn-paper-collage` (07) · `coquette-ballet-satin` (02) · `risograph-print` (05) |
-| **Pets / Animals (Cats, Dogs, Wildlife)** | `wes-anderson-symmetry` (06) · `needle-felt-plush` (07) · `classical-oil-baroque` (04) · `ukiyo-e-woodblock` (03) · `ghibli-pastoral-anime` (10) · `polaroid-peel-film` (06) · `kawaii-playful-3d` (07) · `linocut-block-print` (05) |
-| **E-Commerce Promo / Flash Sale / SKU** | `ecommerce-conversion` (01) · `pop-dopamine-bold` (10) · `surreal-miniature` (08) · `vintage-matchbox-label` (05) · `brutalist-typo-poster` (10) · `memphis-80s-geo` (10) · `cryo-ice-crystal-freeze` (08) |
-| **Tea / Liquor / Heritage / Hanfu / Gifts** | `guochao-neo-chinese` (03) · `song-ink-minimal` (03) · `gilded-qinglv-landscape` (03) · `dunhuang-mineral` (03) · `chinese-woodblock-nianhua` (03) · `layered-papercut` (07) · `embossed-letterpress-cotton` (05) |
-| **3C Electronics / AI / Hardware / Gaming** | `cyber-tech-futurism` (09) · `technical-patent-blueprint` (05) · `cross-section-cutaway` (08) · `xray-translucent-glow` (08) · `frutiger-aero-gloss` (09) · `isometric-25d` (08) · `glitch-rgb-split` (09) |
-| **Food / Coffee / Beverages / Bakery** | `warm-food-editorial` (01) · `showa-retro-japan` (03) · `mediterranean-sun-drenched` (02) · `claymation-stopmotion` (07) · `american-vintage-poster` (06) · `watercolor-gouache` (04) · `ugly-cute-doodle` (10) |
-| **Home / Lifestyle / Books / Stationery** | `japanese-clean-lifestyle` (02) · `nordic-hygge-cozy` (02) · `dark-academia-library` (02) · `cottagecore-pastoral` (02) · `ceramic-porcelain-crackle` (07) · `crochet-amigurumi-yarn` (07) · `korean-creamy-ins` (02) |
-| **Cinema / Music / Indie Events / Drops** | `film-cinematic-portrait` (06) · `city-pop-80s` (09) · `vaporwave-synthwave` (09) · `psychedelic-60s-groove` (09) · `punk-zine-xerox` (09) · `concert-ticket-ephemera` (05) · `tarot-esoteric-gold` (10) |
-| **Design Objects / Exhibitions / Keynotes** | `swiss-bauhaus-grid` (01) · `gallery-object-sculpture` (01) · `corporate-keynote-summit` (01) · `de-stijl-mondrian` (04) · `victorian-steel-engraving` (05) · `origami-low-poly-paper` (07) · `thermal-infrared-vision` (08) |
+| **Luxury / Perfume / Skincare / Jewelry** | `minimal-luxury` (01) · `cloisonne-enamel-goldwire` (12) · `liminal-poolcore-uncanny` (12) · `ebru-water-marbling` (12) · `wet-plate-tintype-1850s` (11) · `glassmorphism-refraction` (08) · `cyanotype-blueprint-photo` (05) |
+| **Fashion / Beauty / KOL Portraits** | `editorial-magazine` (01) · `direct-flash-paparazzi` (06) · `chinese-90s-calendar-dream` (12) · `inflatable-chrome-foil` (12) · `hk-90s-neon-retro` (06) · `torn-paper-collage` (07) · `acid-etched-brushed-steel` (12) |
+| **Pets / Animals (Cats, Dogs, Wildlife)** | `wes-anderson-symmetry` (06) · `cctv-fisheye-nightcam` (11) · `blister-pack-starter-toy` (11) · `ikea-assembly-manual` (11) · `stone-ink-rubbing` (12) · `needle-felt-plush` (07) · `classical-oil-baroque` (04) · `ukiyo-e-woodblock` (03) |
+| **E-Commerce Promo / Flash Sale / SKU** | `ecommerce-conversion` (01) · `blister-pack-starter-toy` (11) · `inflatable-chrome-foil` (12) · `surreal-miniature` (08) · `vintage-matchbox-label` (05) · `thermal-receipt-dither` (11) · `pop-dopamine-bold` (10) |
+| **Tea / Liquor / Heritage / Hanfu / Gifts** | `guochao-neo-chinese` (03) · `chinese-shadow-puppetry` (12) · `cloisonne-enamel-goldwire` (12) · `stone-ink-rubbing` (12) · `gilded-qinglv-landscape` (03) · `song-ink-minimal` (03) · `layered-papercut` (07) |
+| **3C Electronics / AI / Hardware / Gaming** | `cyber-tech-futurism` (09) · `sem-electron-microscope` (11) · `motorsport-f1-telemetry` (11) · `acid-etched-brushed-steel` (12) · `redacted-classified-dossier` (11) · `technical-patent-blueprint` (05) · `cross-section-cutaway` (08) |
+| **Food / Coffee / Beverages / Bakery** | `warm-food-editorial` (01) · `vintage-lambeth-cake` (12) · `thermal-receipt-dither` (11) · `showa-retro-japan` (03) · `claymation-stopmotion` (07) · `mediterranean-sun-drenched` (02) · `ugly-cute-doodle` (10) |
+| **Home / Lifestyle / Books / Stationery** | `japanese-clean-lifestyle` (02) · `nordic-hygge-cozy` (02) · `dark-academia-library` (02) · `ceramic-porcelain-crackle` (07) · `ebru-water-marbling` (12) · `braille-stipple-dotmatrix` (12) · `korean-creamy-ins` (02) |
+| **Cinema / Music / Indie Events / Drops** | `film-cinematic-portrait` (06) · `vinyl-sleeve-ringwear` (11) · `airline-safety-hazard` (11) · `redacted-classified-dossier` (11) · `city-pop-80s` (09) · `psychedelic-60s-groove` (09) · `tarot-esoteric-gold` (10) |
+| **Design Objects / Exhibitions / Keynotes** | `swiss-bauhaus-grid` (01) · `gallery-object-sculpture` (01) · `braille-stipple-dotmatrix` (12) · `liminal-poolcore-uncanny` (12) · `de-stijl-mondrian` (04) · `victorian-steel-engraving` (05) · `thermal-infrared-vision` (08) |
 
 ---
 
-## Part 2: Complete 100-Style Master Index
+## Part 2: Complete 120-Style Master Index
 
 | # | Style ID | 中文名 | 媒介 / 核心特征 | Pack |
 | :-: | :--- | :--- | :--- | :--- |
@@ -127,3 +127,23 @@
 | 98 | `pixel-art-8bit` | 像素艺术 8-bit/16-bit | 复古像素点阵、经典掌机调色板、极客感 | [10-illustration-pop-niche.md](./styles/10-illustration-pop-niche.md) |
 | 99 | `ugly-cute-doodle` | 丑萌 / 天真手绘涂鸦 | 歪扭手绘线、搞怪松弛表情、高保存率吐槽 | [10-illustration-pop-niche.md](./styles/10-illustration-pop-niche.md) |
 | 100 | `tarot-esoteric-gold` | 塔罗神秘学 / 星象烫金 | 对称塔罗拱门、日月星辰金线、神秘仪式感 | [10-illustration-pop-niche.md](./styles/10-illustration-pop-niche.md) |
+| 101 | `cctv-fisheye-nightcam` | CCTV 监控 / 门铃鱼眼夜视风 | 180°极端鱼眼、夜视绿调、REC时间码 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 102 | `sem-electron-microscope` | 扫描电镜 / 科研微观玻片风 | 纳米微米表面肌理、暗场立体、50μm比例尺 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 103 | `thermal-receipt-dither` | 热敏小票 / 传真机 1-bit 点阵风 | 纯黑白1-bit抖动网点、热敏纸卷边小票 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 104 | `wet-plate-tintype-1850s` | 1850s 湿版火棉胶 / 百年锡版风 | 药水黑边、金属银盐灵魂质感、玻璃划痕 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 105 | `blister-pack-starter-toy` | 透明吸塑玩具吊卡 Starter Pack | 热塑透明泡壳、印刷卡板吊孔、3件配件槽 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 106 | `ikea-assembly-manual` | 宜家式极简组装说明书风 | 白底黑单线拆解步骤、虚线箭头、配件编号 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 107 | `motorsport-f1-telemetry` | F1 赛车涂装 / 遥测数据 HUD 风 | 碳纤维斜切条纹、赞助商微标、转速遥测 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 108 | `vinyl-sleeve-ringwear` | 磨损黑胶封套 / 复古唱片价签风 | 纸套圆环磨损压痕、做旧纸边、价签贴纸 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 109 | `airline-safety-hazard` | 70s 航空安全卡 / 工业警示铁牌风 | 明黄警示斜纹、无五官示意、铆钉铁牌字 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 110 | `redacted-classified-dossier` | 机密档案袋 / 保密涂黑物证风 | 牛皮纸卷宗、黑条涂黑██████、曲别针物证 | [11-unconventional-optics-media.md](./styles/11-unconventional-optics-media.md) |
+| 111 | `chinese-shadow-puppetry` | 皮影戏 / 镂空驴皮背光美学 | 半透明彩绘皮料、关节铜铆钉、暖光透影 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 112 | `cloisonne-enamel-goldwire` | 景泰蓝 / 掐丝珐琅金丝釉面 | 凸起掐丝金线、宝石蓝翠绿琉璃立体釉面 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 113 | `stone-ink-rubbing` | 金石碑拓 / 出土文物拓片风 | 乌黑墨纸斑驳石纹、白阴刻线、朱红藏印 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 114 | `chinese-90s-calendar-dream` | 90s 中式挂历 / 国营照相馆梦核 | 柔焦滤镜、油画云朵幕布、烫金挂历月历 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 115 | `vintage-lambeth-cake` | 复古宫廷裱花奶油蛋糕风 | 繁复褶皱奶油花边、樱桃糖珠、裱花奶油字 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 116 | `inflatable-chrome-foil` | 金属铝箔充气气球雕塑风 | 真实铝箔褶皱、压边焊缝、膨胀金属反光 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 117 | `ebru-water-marbling` | 土耳其水面湿拓画 / 流体大理石 | 针梳拉丝流体旋涡、钴蓝陶土矿物大理石纹 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 118 | `liminal-poolcore-uncanny` | 阈限空间 / 池核梦核诡谲极简 | 空旷白瓷砖泳池、微过曝冷天光、孤寂水影 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 119 | `acid-etched-brushed-steel` | 强酸蚀刻拉丝不锈钢工业风 | 强酸蚀刻凹纹、钢印编号、冷冽拉丝金属光 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 120 | `braille-stipple-dotmatrix` | 盲文凸点 / 精密半调点彩雕塑 | 凸起盲文点阵、疏密网点浮雕、侧光微阴影 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |

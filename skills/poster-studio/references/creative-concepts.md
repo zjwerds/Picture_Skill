@@ -79,3 +79,15 @@ Style determines the *skin/medium*; **Creative Concept** determines the *cogniti
     - *Typography Anchor*: Minimalist Swiss/monospace caption reinforcing the symbol wit.
 24. `selective-spot-color` (**极简孤色聚焦**): Render 90% of the poster in stark B&W, charcoal sketch, or muted slate so a single magnetic focal point (odd-eyed amber & azure, crimson lipstick, hero product, or title) erupts as the sole vivid color.
     - *Typography Anchor*: Either crisp monochrome ink or matching the single isolated spot color.
+
+---
+
+## Wild Combination Alchemy (大胆野路子混搭示范)
+
+Pair Creative Concepts with Packs `11–12` for unforgettable Option 3 wildcard proposals:
+- `artifact-disguise` × `redacted-classified-dossier`: Manila evidence folder with black redaction bars (`██████`), paper-clipped hero shot, and red `TOP SECRET` stamp.
+- `fourth-wall-popout` × `cctv-fisheye-nightcam`: `180°` green-tinted porch doorbell cam catching a late-night pet/product close-up right at the glass lens.
+- `anatomical-dissection` × `ikea-assembly-manual`: Pure white monoline step-by-step assembly manual humorously dissecting a pet or 3C device into numbered parts (`1x`, `2x`).
+- `surface-breach-linkage` × `stone-ink-rubbing`: Ancient charcoal stone rubbing cracked open in the middle to reveal a luminous modern color hero reaching out across the stone edge.
+- `material-transmutation` × `vintage-lambeth-cake`: Product/pet silhouette reimagined inside an ornate Lambeth buttercream cake with piped icing headline.
+- `extreme-scale-inversion` × `sem-electron-microscope`: Micron-scale dark-field SEM topography turning skin hydration, coffee grounds, or fur into a Nobel-prize alien landscape.
