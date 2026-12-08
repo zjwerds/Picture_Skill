@@ -1,6 +1,6 @@
 # Subject Recognition & Adaptation Playbooks
 
-When reference photos are supplied, **visually inspect them first** (`read_file`) instead of cutting them out mechanically. Describe defining traits accurately so the image model preserves identity while naturally adapting lighting, shadows, and environment.
+When reference photos are supplied, **visually inspect them first** (`read_file`) instead of cutting them out mechanically. Describe defining traits accurately so the image model preserves identity while naturally adapting pose, lighting, shadows, and environment.
 
 ---
 
@@ -10,7 +10,7 @@ When reference photos are supplied, **visually inspect them first** (`read_file`
 - Inspect the product photo and explicitly anchor:
   1. **Silhouette & Proportions**: bottle neck, cap shape, shoe sole profile, device chamfered edges.
   2. **Packaging & Label Cues**: primary brand name, label geometry, material finish (frosted glass, brushed aluminum, matte ceramic, woven fabric).
-  3. **Natural Adaptation**: Instruct the model to keep the product design recognizable and faithful while seamlessly adapting **ambient reflections, contact shadows, and surface grounding** to the new poster scene (so it looks photographed in place, never pasted on).
+  3. **Dynamic Staging**: Unless a rigid catalog front view is required, upgrade static flat product shots using [pose-and-staging.md](./pose-and-staging.md) (`diagonal-levitation`, `pour-and-splash`, `hand-in-frame-reach`, `unboxing-reveal`, or `wind-ribbon-embrace`).
 
 ### Lighting Prompts by Material
 | Material | Lighting Strategy | Prompt Descriptor |
@@ -31,6 +31,7 @@ When reference photos are supplied, **visually inspect them first** (`read_file`
 ### Visual Recognition & Identity Preservation
 - Inspect the portrait reference carefully and lock:
   - Facial structure, eye shape/color, brow character, hairstyle, expression mood, and signature wardrobe/accessories.
+- **Pose Upgrade**: Never freeze a reference selfie into a stiff passport stare — re-stage via [pose-and-staging.md](./pose-and-staging.md) (`over-shoulder-turn`, `candid-mid-stride`, `lean-on-type`, `hand-gesture-framing`, `dynamic-hair-wind`).
 - **Natural Skin & Texture**: Explicitly prevent plastic AI smoothing with `natural skin pores, realistic skin tone transitions, crisp eyelash and individual hair strand detail`.
 - **Rim Light Separation**: Always add subtle edge/hair separation (`soft rim light separating hair and shoulders cleanly from the background`).
 
@@ -43,10 +44,10 @@ When reference photos are supplied, **visually inspect them first** (`read_file`
 
 ## 3. General Objects, Pets & Still Life (`object` — 潮玩 / 宠物 / 文创 / 数码 / 静物)
 
-### Visual Recognition & Storytelling
-- **Distinctive Traits**: For pets or collectibles, visually capture unique markings (e.g., exact heterochromia eye colors — left eye amber gold, right eye sky blue — coat fluffiness, ear shape, or toy paint finish) and reinforce them explicitly in the prompt.
-- **Scale Realism**: Small objects (earbuds, rings, blind boxes, cups) need believable scale anchors (pebbles, book edges, moss, linen folds, natural tabletop grain) unless intentionally framed as surreal miniature (`surreal-miniature`).
-- **Hero Angle & Atmosphere**: Prefer dynamic `15°–35°` three-quarter or slightly monumental angles with subtle environmental life (sunbeams, dust motes, mist, dappled leaf shadows).
+### Visual Recognition & Living Energy
+- **Distinctive Traits**: For pets or collectibles, visually capture unique markings (e.g., exact heterochromia eye colors — left eye amber gold, right eye sky blue — coat fluffiness, ear shape, or toy paint finish) and lock them explicitly in the prompt.
+- **Alive Animal Posing**: Animals MUST feel alive, never stuffed or static — choose a vivid pose from [pose-and-staging.md](./pose-and-staging.md) (`curious-head-tilt`, `paw-over-frame`, `peek-behind-type`, `paw-batting-prop`, `regal-lounge-glance`, `mid-leap-freeze`, `tail-wrap-letter`).
+- **Scale Realism & Atmosphere**: Small objects need believable scale anchors (pebbles, book edges, moss, linen folds) unless framed as `surreal-miniature`, enriched with subtle atmospheric life (sunbeams, dust motes, mist, dappled leaf shadows).
 
 ---
 
