@@ -6,28 +6,26 @@ AI 视觉与海报创作 Agent Skills 仓库（兼容 Antigravity、Claude Code�
 
 ## 收录 Skill
 
-### `poster-studio` — 全品类海报策划与提示词设计工作室
+### `poster-studio` — 4 维正交 · 全品类海报策划与提示词设计工作室
 
 面向**商品海报**（电商主图 / 促销 KV / 新品首发）、**人物海报**（模特大片 / 嘉宾演讲 / KOL / 影视写真）以及**通用物品与宠物**（萌宠 / 潮玩 / 美食 / 文创 / 数码 / 活动宣发）的纯提示词驱动视觉设计 Skill。
 
+核心架构：**24 大底层创意引擎 × 100 种跨媒介画风 × 30 种动态 Pose × 原生融合字体**。
+
 #### 核心特性
-- **严格单版直出省 Token**：默认每次仅筛选 1 套最优风格、组装 1 套完整提示词并生成 **1 张成品图**（绝不盲目多版抽卡浪费 Token），仅在用户主动要求对比或出现致命文字/主体缺陷时才二次输出。
-- **动态 Pose 与生命感调度（`references/pose-and-staging.md`）**：严格区分**身份锁定**与**动作重构**——避免把参考图人物、宠物或商品拍成呆板“证件照”，内置 30 种生动动作库（如宠物歪头杀、扒框破框、文字后探头、飞扑定格；人物回眸、依托大字、行走抓拍；商品斜角悬浮、倾倒飞溅等）。
-- **100 种美学风格 · 两级按需加载（防风格同质化）**：
-  - **第一级总索引**（`references/style-matrix.md`）：跨媒介多样性路由表 + 100 种风格紧凑索引，禁止模型总是套用极简/杂志风，按需只读命中的 1 个分册，零上下文膨胀。
-  - **第二级 10 大分册**（`references/styles/*.md`，每册 10 种，共 100 种）：
-    1. `01-commercial-luxury.md` — 商业摄影与奢华棚拍（1–10）
-    2. `02-lifestyle-atmospheric.md` — 生活方式与情绪氛围（11–20）
-    3. `03-eastern-global-heritage.md` — 东方国潮与全球非遗（21–30）
-    4. `04-fine-art-painting.md` — 纯艺绘画媒介（31–40）
-    5. `05-printmaking-ephemera.md` — 版画工艺与纸品票据（41–50）
-    6. `06-cinema-photography.md` — 电影美学与胶片摄影（51–60）
-    7. `07-tactile-craft-3d.md` — 实体手作触感与萌趣 3D（61–70）
-    8. `08-surreal-optical-space.md` — 超现实空间与光学实验（71–80）
-    9. `09-retro-subculture-tech.md` — 复古时代、亚文化与赛博科技（81–90）
-    10. `10-illustration-pop-niche.md` — 插画、波普潮流与小众美学（91–100）
-- **6 大爆款视觉钩子 + 8 套高转化标杆范例**（`references/prompt-engineering.md`）：字体前后穿插遮挡、`f/1.4` 前景虚化三层景深、空间穿插建筑、3D 破框微缩、`1/4000s` 动态定格与 `70/25/5` 色彩克制。
-- **完全引擎无关（Engine-Agnostic） & 字体与画面一体生成**：适配 Gemini / Nano Banana、GPT Image、即梦 Seedream、通义万相 Qwen-Image、Midjourney、Flux 等任意模型，原生生成与画面材质一致的字体。
+- **出图前「最多 3 选 1」强制差异化确认（防跑偏 + 省 Token）**：
+  - 未指定风格/创意时，模型先给出 **3 个完全不同赛道**（来自不同创意家族、不同画风分册、不同动态 Pose）的方案供选择，用户确认 `1`/`2`/`3` 后才加载命中的 **1 个分册**，**严格只生成 1 张成品图**（也可说“直接出图”跳过确认）。
+- **24 大去重创意构图引擎（`references/creative-concepts.md`，6 大家族 × 4 种）**：
+  - **物理介质破界**：表皮破界内外联动（撕纸破洞/拉链/卷角）、第四面墙错觉（破框/贴雨窗）、折痕立体书、日常载体伪装（号外/登机牌/火柴盒）
+  - **形态与材质魔术**：异质同构、材质置换、固态融化/消解、形态渐变演化
+  - **空间、尺度与视角悖论**：埃舍尔矛盾空间、极端尺度反转、错位透视脑洞、微距见宇宙
+  - **完形心理学与双重视觉**：图地反转正负形、刻意减缺完形填空、移形换影/镜像秘境、聚沙成塔微粒成象
+  - **解构、透视与时间折叠**：奇观解剖/爆炸剖面、切片棱镜重组、时间折叠双态同框、因果连锁动态势能
+  - **文字即图形与符号颠覆**：文字容器/巨字建筑、文字图形化、条码/符号颠覆、极简孤色聚焦
+- **100 种美学风格 · 两级按需加载（10 大分册 × 10 种，防风格同质化）**：
+  - `01-commercial-luxury.md`（商业奢华棚拍） · `02-lifestyle-atmospheric.md`（生活方式氛围） · `03-eastern-global-heritage.md`（东方国潮非遗） · `04-fine-art-painting.md`（纯艺绘画媒介） · `05-printmaking-ephemera.md`（版画与纸品票据） · `06-cinema-photography.md`（电影与胶片摄影） · `07-tactile-craft-3d.md`（实体手作与 3D） · `08-surreal-optical-space.md`（超现实与光学实验） · `09-retro-subculture-tech.md`（复古亚文化与赛博） · `10-illustration-pop-niche.md`（插画波普与小众）
+- **动态 Pose 与生命感调度（`references/pose-and-staging.md`）**：严格区分身份锁定与动作重构，内置 30 种生动动作，拒绝呆板证件照。
+- **完全引擎无关 & 字体一体生成**：适配 Gemini / Nano Banana、GPT Image、即梦 Seedream、通义万相 Qwen-Image、Midjourney、Flux 等任意模型。
 
 ---
 
@@ -41,6 +39,7 @@ Picture_Skill/
     └── poster-studio/
         ├── SKILL.md
         └── references/
+            ├── creative-concepts.md
             ├── style-matrix.md
             ├── pose-and-staging.md
             ├── subject-playbooks.md
@@ -73,14 +72,3 @@ npx skills add https://github.com/zjwerds/Picture_Skill --skill poster-studio
 将本仓库中的 `skills/poster-studio` 目录复制到你所用 Agent 的对应路径即可：
 - **Antigravity**：`.agents/skills/poster-studio`（项目级）或 `~/.gemini/config/skills/poster-studio`（全局）
 - **Claude Code / Codex / Cursor**：`.claude/skills/poster-studio` 或 `.agents/skills/poster-studio`
-
----
-
-## 使用示例
-
-1. **宠物 / 动物海报（动态 Pose + 跨媒介选风）**：
-   > “用这张异瞳白猫的照片做一张海报，动作自然生动一点，风格你自主挑选最亮眼的，主标题《双色星眸》。”
-2. **商品海报（斜角悬浮 / 场景融合）**：
-   > “基于这张护肤品图片帮我设计一张小红书 3:4 风格海报，主标题《琥珀精萃》，氛围高级有质感。”
-3. **人物 / 活动海报**：
-   > “帮我做一张 9:16 的独立音乐人巡演海报，主标题《夜航船》，副标题 2026 冬季限定巡演。”

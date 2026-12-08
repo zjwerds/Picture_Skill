@@ -1,40 +1,34 @@
 # Viral Commercial Poster Prompt Engineering
 
-Great AI posters fail when prompts ask for generic "pretty backgrounds" that fill every pixel with noise, or when subjects freeze like stiff ID photos. Build every prompt around **1 clear focal hero + 1 alive Pose/Action + 1 Signature Visual Hook + real optics/medium physics + integrated typography + `70/25/5` color restraint**.
+Great AI posters combine **1 Creative Concept Engine (`creative-concepts.md`) + 1 Distinct Medium/Style (`style-matrix.md`) + 1 Alive Pose (`pose-and-staging.md`) + Real Optics/Medium Physics + Integrated Typography + `70/25/5` color restraint**.
 
-> **Model-Agnostic Language Rule**: Write rich Chinese prompts when crafting Chinese-heavy posters (supported natively by Seedream / 即梦, Qwen-Image / 通义万相, Nano Banana, GPT Image) or crisp English with exact quoted strings `"..."`. Never append CLI flags like `--ar` unless the user asks for Midjourney syntax — state aspect ratio naturally (e.g., `vertical 3:4 commercial poster`).
+> **Model-Agnostic Language Rule**: Write rich Chinese prompts when crafting Chinese-heavy posters (supported natively by Seedream / 即梦, Qwen-Image / 通义万相, Nano Banana, GPT Image) or crisp English with exact quoted strings `"..."`. Never append CLI flags like `--ar` unless the user asks for Midjourney syntax — state aspect ratio naturally (e.g., `vertical 3:4 poster`).
 
 ---
 
-## Part 1: The 6 Viral Commercial Visual Hooks (爆款海报核心手法)
+## Part 1: The 6 Viral Commercial Visual Hooks (爆款执行手法)
 
-Always inject **at least 1** of these proven spatial/optical hooks into your prompt:
+Combine your chosen **Creative Concept** with at least 1 optical/spatial craft hook below:
 
-1. **Typography–Subject Interweaving & Occlusion (字体与主体前后穿插遮挡)**
-   - Hero title letters sit physically **behind** the model's shoulder/hair or hero silhouette, while foreground petals, water splashes, paws, or light beams pass **in front of** the letter strokes.
-2. **Three-Layer `f/1.4` Depth & Foreground Bokeh (前景大光圈虚化三层景深)**
-   - Soft out-of-focus foreground botanical branch/glass edge framing the corner (`f/1.4` bokeh) + razor-sharp mid-ground hero + creamy blurred depth background.
-3. **Spatial Interweaving & Surreal Architecture (空间穿插与错位建筑)**
-   - Translucent jade glass waves and smooth travertine stone arches slicing around the floating hero, or an indoor minimalist archway opening onto sunlit dunes/sea.
-4. **3D Pop-Out & Surreal Miniature (破框而出与微缩奇观)**
-   - Subject physically bursting out of an inner poster frame (`paw-over-frame` / `breaking-portal`), or standing monumentally inside a tilt-shift miniature handcrafted world.
-5. **Frozen Kinetic Motion (高速快门动态定格)**
-   - `1/4000s` shutter freezing crystal water splashes, crushed ice, swirling silk, mid-leap fur, or rising aromatic steam mid-air around the hero.
-6. **Optical Physics & Material Tension (光学物理与材质反差)**
-   - Tyndall sunlight beams on Wabi-sabi micro-cement, wet dark slate caustics, subsurface scattering on frosted glass, or contrasting cold metal/glass against warm wool/stone under strict `70/25/5` color restraint.
+1. **Typography–Subject Interweaving & Occlusion (字体与主体前后穿插遮挡)**: Hero letters sit physically behind the subject's shoulder/hair/silhouette while petals, droplets, paws, or light beams pass in front of strokes.
+2. **Three-Layer `f/1.4` Depth & Foreground Bokeh (前景大光圈虚化三层景深)**: Soft out-of-focus foreground branch/glass edge (`f/1.4` bokeh) + razor-sharp mid-ground hero + creamy blurred background.
+3. **Spatial Interweaving & Surreal Architecture (空间穿插与错位建筑)**: Translucent jade glass waves or travertine arches slicing around the hero, or an indoor archway opening onto sunlit dunes/sea.
+4. **3D Pop-Out & Physical Breach (破框/破洞与立体联动)**: Subject reaching physically across torn paper edges, glass panes, or inner borders casting real 3D shadows.
+5. **Frozen Kinetic Motion (高速快门动态定格)**: `1/4000s` shutter freezing water splashes, crushed ice, swirling silk, mid-leap fur, or aromatic steam mid-air.
+6. **Optical Physics & Material Tension (光学物理与材质反差)**: Tyndall sunlight beams on micro-cement, wet slate caustics, subsurface scattering, or cold glass/metal vs warm wool/paper under strict `70/25/5` restraint.
 
 ---
 
 ## Part 2: Engine-Agnostic Master Formulas
 
-### Formula 1: Complete Poster from Scratch (Visuals + Alive Pose + Integrated Typography)
+### Formula 1: Complete Poster from Scratch (Concept + Style + Alive Pose + Typography)
 
 ```text
 [Format & Style]: A <aspect ratio, e.g. vertical 3:4> poster in <selected style/medium>, adhering to a disciplined 70/25/5 <dominant / secondary / accent> color palette.
-[Hero Subject & Dynamic Pose]: <detailed subject, tactile surface finish>, captured in an expressive <selected pose from pose-and-staging.md: e.g. curious 18° head tilt with perked ears / candid over-shoulder turn / 25° diagonal levitation> with lively eyes and natural motion.
-[Visual Hook & Depth Layering]: <1–2 hooks from Part 1: e.g. three-layer f/1.4 foreground bokeh / spatial interweaving / 3D pop-out frame / frozen splash>.
-[Optics / Medium Physics]: <Shot on 85mm f/1.4 / 35mm cinema / authentic linocut ink-on-paper / tactile wool macro>, <directional key light + crisp rim light + shadows>, zero stiff plastic AI look.
-[Integrated Typography]: Integrated natively into the <zone / behind-subject layer / clean negative space>, render the exact title "<HERO_TITLE>" in <style-matched lettering form & material> with crisp legibility and contrast, paired with compact subtitle "<SUBTITLE>" <and optional micro tag "<TAG>">.
+[Creative Concept / Spatial Mechanic]: Built around the <chosen Concept ID from creative-concepts.md> visual mechanism — <exact spatial/metaphorical structure: e.g. outer monochrome broadsheet torn open in the center to reveal a vibrant world / cast shadow transforming into a hidden alter-ego / giant glass letter container>.
+[Hero Subject & Dynamic Pose]: <detailed subject, tactile surface finish>, captured in an expressive <selected pose from pose-and-staging.md: e.g. curious 18° head tilt / paw reaching across the torn edge / over-shoulder turn> with lively eyes and natural vitality.
+[Optics / Medium Physics & Depth]: <Shot on 85mm f/1.4 / 35mm cinema / authentic linocut ink-on-paper / tactile felt macro>, <key light + crisp rim light + real shadows>.
+[Integrated Typography]: Integrated natively into the <zone / artifact masthead / glass surface / clean negative space>, render ONLY the exact title "<HERO_TITLE>" in <style-matched lettering form & material> with crisp legibility, paired with compact subtitle "<SUBTITLE>".
 [Guardrails]: Render ONLY the exact quoted text cleanly and accurately; no extra gibberish words, no fake logos, no watermarks, no deformed limbs or warped objects.
 ```
 
@@ -43,21 +37,21 @@ Always inject **at least 1** of these proven spatial/optical hooks into your pro
 ```text
 Using the attached reference image(s) as the hero subject:
 - [Identity Lock]: Faithfully preserve the defining traits observed in the reference — <exact product silhouette, packaging label & brand mark / portrait facial structure, hairstyle / pet fur texture & exact eye colors>.
-- [Dynamic Pose Upgrade & Vitality]: Keep identity 100% faithful while re-staging the posture into <selected pose from pose-and-staging.md: e.g. playful 15° head tilt with one paw resting over an inner frame edge / relaxed over-shoulder glance / tilted mid-air levitation>, giving sparkling lively eyes and organic energy instead of a stiff static stare.
-- [Scene, Hook & Lighting Adaptation]: Place the subject naturally inside <style-matched environment>, seamlessly adapting ambient reflections, edge rim light, and grounded shadows while applying <chosen Visual Hook>. Remove any screenshot borders, rounded corners, or compression artifacts.
-- [Composition & Typography]: Frame as a <aspect ratio> <composition archetype>, keeping the subject's <face/eyes/key label> 100% unobstructed. Render exact title "<HERO_TITLE>" in <style-matched typography & material> cleanly in the <zone>, with optional concise subtitle "<SUBTITLE>".
+- [Dynamic Pose Upgrade & Vitality]: Keep identity 100% faithful while re-staging the posture into <selected pose from pose-and-staging.md: e.g. curious 15° head tilt with one paw resting over a torn paper breach / over-shoulder turn / 25° diagonal levitation>, giving sparkling lively eyes and organic energy instead of a stiff static stare.
+- [Creative Concept & Scene Adaptation]: Embed the subject into the <chosen Concept ID from creative-concepts.md> architecture inside <style-matched environment>, seamlessly adapting ambient reflections, edge rim light, and grounded shadows across boundaries. Remove any screenshot borders, rounded corners, or compression artifacts.
+- [Composition & Typography]: Frame as a <aspect ratio> poster keeping the subject's <face/eyes/key label> 100% unobstructed. Render exact title "<HERO_TITLE>" in <style-matched typography & material> cleanly in the <zone>, with optional concise subtitle "<SUBTITLE>".
 - [Guardrails]: Natural skin/fur/material physics. Render ONLY the exact quoted text legibly; no extra random characters or watermarks.
 ```
 
 ### Formula 3: Pure-Visual / Textless Key Art (Only When User Asks for No Text)
 
 ```text
-A <aspect ratio> textless key visual in <selected style/medium>. <Hero subject + alive dynamic pose + tactile materials>, <Visual Hook + three-layer optical/medium depth>, disciplined 70/25/5 color palette. Pure visual artwork only — NO text, NO letters, NO numbers, NO logos, NO watermarks.
+A <aspect ratio> textless key visual in <selected style/medium>, executing the <chosen Concept ID> spatial metaphor. <Hero subject + alive dynamic pose + tactile materials>, <three-layer optical/medium depth>, disciplined 70/25/5 color palette. Pure visual artwork only — NO text, NO letters, NO numbers, NO logos, NO watermarks.
 ```
 
 ---
 
-## Part 3: 8 High-Converting Viral Prompt Benchmarks (实战爆款标杆范例)
+## Part 3: 10 High-Converting Viral Prompt Benchmarks (实战爆款标杆范例)
 
 1. **高奢美妆/香水（斜角悬浮 + 字体穿插 + 水花景深）**：
    `竖版3:4高定商业广告大片，85mm f/1.4大光圈浅景深。画面黄金分割位斜角悬浮（25度动态倾角）一瓶晶莹磨砂琥珀玻璃精华瓶，1/4000s高速快门定格清透水花与白色茉莉花瓣在瓶身周围悬浮飞溅。背景为深邃墨绿暗调光斑（70%深墨绿、25%琥珀玻璃质感、5%鎏金高光）。画面上中部排布立体烫金衬线中文大标题“东方寻香”，部分飞溅水珠与花瓣自然穿插遮挡在字体笔画前方与后方，形成强三维空间遮挡感，下方小字“植萃冷萃精华”。电影级侧逆轮廓光，仅渲染引号内清晰文字，无多余乱码水印。`
@@ -75,3 +69,7 @@ A <aspect ratio> textless key visual in <selected style/medium>. <Hero subject +
    `竖版3:4高级美食商业特写海报，微距大光圈镜头。暗调深焙岩板桌面，一只人手正将琥珀冷萃液缓缓倾倒入满载碎冰的透明玻璃杯，1/4000s定格晶莹冰块跃起、水珠飞溅与细腻冷雾缭绕，暖金色逆光打亮通透感与杯壁凝露。顶部暗调虚化区排布食欲感烫金粗衬线中文“一口入夏”与微标“现萃原叶”，70%暗调岩板衬托主体高亮食欲感。`
 8. **国潮节庆礼盒（丝带环绕开启 + 前景桂花虚化 + 宣纸毛笔字）**：
    `竖版3:4东方美学国潮商业海报。青瓷釉色与温润宣纸底纹背景（70%青灰、25%暖木漆器、5%朱砂红）。漆器礼盒微启一角，金色流光丝带如微风拂过般环绕礼盒轻盈飘舞，前景边缘虚化一枝微距桂花枝条形成f/1.4大光圈遮挡景深。右侧竖排飘逸毛笔书法标题“月满清秋”，辅以一枚微缩朱砂篆刻印章“秋”，桂花枝影与书画边缘交错呼应，柔和暖灯聚光凸显东方诗意。`
+9. **撕纸破洞内外联动（表皮破界 `surface-breach-linkage` + 复古号外风）**：
+   `竖版3:4创意视觉海报。外层是一张真实的复古米黄新闻纸头版，带着细微印刷网点与分栏排版，上方印着醒目的粗衬线大标题“双色星眸”及报刊日期角标。报纸正中央被物理性地撕开一个不规则破洞，洞口露出粗糙的纸纤维毛边并向外层投下真实三维投影；破洞里面是一个色彩饱满、阳光明媚的春日奇幻花海，一只毛茸茸的异瞳白猫正带着15度好奇歪头从破洞中探出身来，一只毛绒前爪搭出撕裂纸边，形成强打破次元壁的视觉震撼。`
+10. **影子剧场反差（移形换影 `shadow-reflection-secret` + 极简孤色聚焦）**：
+    `竖版3:4极简超现实创意海报。70%大面积温暖石灰石墙面留白，午后低角度强斜阳在地面与墙面上投射出修长戏剧性剪影。画幅偏左下角一只小巧优雅的白猫正回眸端坐，而它在墙面上拉出的巨大影子却是一只昂首咆哮的雄狮轮廓，影子内部透出细腻金色微光。上方干净高光留白处排版克制优雅的衬线中文标题“心有猛虎”与英文小字“HIDDEN ROYALTY”，留白呼吸感十足，构图一眼震撼。`
