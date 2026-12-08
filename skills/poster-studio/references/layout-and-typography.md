@@ -38,7 +38,7 @@ Typography is **generated together with the artwork** inside the image model. Ne
 
 1. **Physical Depth Interweaving (`字体穿插`)**: For magazine/luxury/3C posters, specify what passes **behind** vs **in front of** the title (`hero letters tucked partially behind the model's shoulder while petals or light beams cut across the front`), while keeping **eyes, faces, and product brand labels 100% unobstructed**.
 2. **Keep Copy Punchy (`2–6` Chinese Chars)**: Mobile feeds reward a 3-second hook — stick to **1 short Hero Title** (`2–6` Chinese chars or `1–3` English words) + optional `1` concise subtitle (`4–12` chars). Wrap every exact string in straight quotes (`"..."`).
-3. **High-Contrast Clean Zone**: Anchor lettering against an uncluttered tonal zone (`crisp ivory lettering against deep olive shadow`) and finish with `Render ONLY the exact quoted text cleanly and legibly; no extra random letters or watermarks.`
+3. **High-Contrast Clean Zone**: Anchor lettering against an uncluttered tonal zone (`crisp ivory lettering against deep olive shadow`) and keep text directives positive (`crisp legible lettering reading exclusively "..."` with clean uncluttered margins).
 
 ---
 
