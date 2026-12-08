@@ -15,7 +15,7 @@
 - **Visual & Lighting DNA**: Hyper-tactile needle-felted wool fibers, delicate fuzz silhouette rim-lit by warm light, stitched fabric warmth.
 - **Palette Archetype**: Bg `#FAF4EB`; Accent `#D9826C` / `#7C9885` / `#E6B86E`; Ink `#3B2E28`.
 - **Typography & Layout**: Friendly rounded sans + soft stitched/badge accents + airy upper sky/wall space; `hero-bottom-up`.
-- **Prompt Keywords**: `cozy needle-felted wool world, fuzzy tactile textile photography, soft studio backlight illuminating wool fibers, warm pastel handcrafted charm`.
+- **Prompt Keywords**: `cozy needle-felted wool world, macro textile photography, warm backlight illuminating fine wool fuzz halo, f/1.4 foreground wool hills, tactile handcrafted charm`.
 - **Avoid**: Cold metallic hardware vibes, razor-sharp harsh vector lines.
 
 ### `claymation-stopmotion` (黏土定格动画风)
@@ -31,7 +31,7 @@
 - **Visual & Lighting DNA**: Smooth matte-vinyl 3D render, pastel studio sky, rounded floating props, gentle ambient occlusion.
 - **Palette Archetype**: Bg `#FFF5D6` / `#EAF6FF`; Accent `#FF9EBB` / `#70C1FF`; Ink `#3D2C2E`.
 - **Typography & Layout**: Friendly rounded sans + puffy pill tags + centered joyful floating stage; `ecom-stage` or `hero-bottom-up`.
-- **Prompt Keywords**: `adorable matte vinyl 3D commercial render, soft pastel studio lighting, playful miniature clouds and props, frosted acrylic textures, cheerful clean composition`.
+- **Prompt Keywords**: `adorable matte vinyl 3D commercial render, bursting out of inner poster frame 3D pop-out illusion, pastel studio sky, crisp rim light, cheerful clean upper space`.
 - **Avoid**: Gritty dark shadows, sharp aggressive typography.
 
 ### `risograph-print` (孔版印刷 Risograph)
@@ -63,7 +63,7 @@
 - **Visual & Lighting DNA**: Giant hero product standing like a monument inside a tiny miniature world, tiny scale figures/props, tilt-shift depth of field.
 - **Palette Archetype**: Harmonized to scene (natural sky `#DCEAF5` or golden desert `#EBD6B3`); Ink `#161A1E` or `#FFFFFF`.
 - **Typography & Layout**: Clean sky/horizon negative space for bold headline + concise subline; `hero-bottom-up`.
-- **Prompt Keywords**: `surreal miniature diorama commercial photography, giant hero product in tiny handcrafted world, tilt-shift macro lens, dramatic golden light, clean sky negative space`.
+- **Prompt Keywords**: `surreal miniature diorama commercial photography, hero bursting out of frame or standing monumental in tiny handcrafted world, tilt-shift f/2.0 macro lens, dramatic golden light, clean sky negative space`.
 - **Avoid**: Confusing cluttered scale where the hero product gets lost.
 
 ### `dreamy-surrealism` (超现实梦境合成)
@@ -71,7 +71,7 @@
 - **Visual & Lighting DNA**: Anti-gravity floating elements, mirrors in deserts, clouds inside studio arches, poetic psychological intrigue.
 - **Palette Archetype**: Bg `#D8E2EC` or `#191825`; Accent `#E29578` / `#83C5BE`; Ink `#15171A` or `#F7F4EF`.
 - **Typography & Layout**: Spacious calm museum typography letting the dream image breathe; `luxury-centerpiece` or `hero-bottom-up`.
-- **Prompt Keywords**: `dreamy surrealist commercial photography, weightless floating composition, mirror reflecting sky on desert sand, soft ethereal studio lighting, museum ad craft`.
+- **Prompt Keywords**: `dreamy surrealist spatial interweaving, translucent jade glass waves and travertine arches slicing around floating hero, desert dune portal, soft ethereal studio lighting, museum ad craft`.
 - **Avoid**: Messy overcrowded sci-fi chaos.
 
 ### `glassmorphism-refraction` (玻璃拟态 / 液态折射)
@@ -79,7 +79,7 @@
 - **Visual & Lighting DNA**: Translucent frosted acrylic/glass plates, crisp light refraction & water caustics, luminous airy depth.
 - **Palette Archetype**: Bg `#EEF4FA` or `#0E1525`; Accent `#38BDF8` / `#A78BFA`; Ink `#0F172A` or `#F8FAFC`.
 - **Typography & Layout**: Clean geometric sans lettering integrated over or behind translucent frosted glass panels against a luminous backdrop; `asymmetric-split`.
-- **Prompt Keywords**: `translucent frosted glass refraction photography, crisp water caustics, luminous studio light passing through acrylic blocks, ultra-clean modern aesthetic`.
+- **Prompt Keywords**: `translucent frosted glass refraction photography, wet dark slate caustics, luminous studio light slicing through acrylic blocks, subsurface scattering, ultra-clean modern aesthetic`.
 - **Avoid**: Muddy dark gray glass without light highlights.
 
 ### `aura-fluid-gradient` (流体弥散渐变 Aura)

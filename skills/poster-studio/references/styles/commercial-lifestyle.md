@@ -7,7 +7,7 @@
 - **Visual & Lighting DNA**: Sculptural soft-box highlights, travertine/limestone plinths, subtle glass caustics, generous negative space (≥45%).
 - **Palette Archetype**: Bg `#F4F1EC` or `#0E0E10`; Accent `#C8A97E` / `#8B7E74`; Ink `#181716` or `#F5F2EB`.
 - **Typography & Layout**: Slender refined Song/serif lettering + wide-tracked light sans subtitle; `luxury-centerpiece` or `asymmetric-split`.
-- **Prompt Keywords**: `quiet luxury commercial still life, travertine stone pedestal, soft diffused studio lighting, delicate glass reflection, generous negative space`.
+- **Prompt Keywords**: `quiet luxury commercial still life, 85mm f/1.4 prime lens, wet travertine stone pedestal, Tyndall window light beams, delicate glass caustics, disciplined 70/25/5 palette, generous negative space`.
 - **Avoid**: Cluttered badges, neon gradients, loud exclamation marks.
 
 ### `editorial-magazine` (时尚杂志编辑风)
@@ -15,7 +15,7 @@
 - **Visual & Lighting DNA**: High-fashion studio strobe or golden window light, crisp skin/fur/fabric texture, masthead + layered depth.
 - **Palette Archetype**: Bg `#FAF9F6` or `#161618`; Accent `#B8292F` / `#1F3A8A` / `#C59B5F`; Ink `#141414` or `#F7F5F0`.
 - **Typography & Layout**: Full-width bold masthead at top, corner micro-metadata (`ISSUE 08`), `magazine-cover` archetype.
-- **Prompt Keywords**: `Vogue editorial photography, clean studio backdrop, crisp directional lighting, sharp texture, upper third negative space for masthead`.
+- **Prompt Keywords**: `Vogue editorial photography, 85mm medium format Hasselblad portrait, crisp directional studio strobe, natural skin pores, masthead title tucked behind model crown and shoulder for physical depth`.
 - **Avoid**: Webpage-card rounded boxes, plastic airbrushed skin, cheap clipart icons.
 
 ### `ecommerce-conversion` (商业大促转化风)
@@ -23,7 +23,7 @@
 - **Visual & Lighting DNA**: Punchy studio rim light, 3/4 hero product on a crisp podium stage, clean top & bottom zones for promo copy.
 - **Palette Archetype**: Bg `#FFF8F3` or `#F2F5FA`; Accent `#E0342B` / `#FF5A1F` / `#175CD3`; Ink `#1A1A1A`.
 - **Typography & Layout**: Heavy bold geometric display lettering + crisp price callout + clean pill badge; `ecom-stage` archetype.
-- **Prompt Keywords**: `commercial e-commerce studio shot, clean podium stage, vibrant crisp lighting, rim light separating product, clean uncluttered top and bottom zones`.
+- **Prompt Keywords**: `commercial e-commerce studio shot, 1/4000s frozen water splash and droplets around sculpted podium stage, razor-sharp rim light separating product, clean uncluttered upper negative space`.
 - **Avoid**: >3 selling-point bullets, clashing rainbow stickers, illegible small prices.
 
 ### `japanese-clean-lifestyle` (日系清新 / 无印生活感)
@@ -31,7 +31,7 @@
 - **Visual & Lighting DNA**: Soft morning window sunlight, venetian blind/leaf shadows, natural oak/linen/plaster, airy low-contrast tones.
 - **Palette Archetype**: Bg `#F7F5F0` / `#EAE4D7`; Accent `#8C9B84`; Ink `#2E2D2B`.
 - **Typography & Layout**: Light-to-regular sans or Song, generous tracking, small tidy bilingual captions; `hero-bottom-up` or `asymmetric-split`.
-- **Prompt Keywords**: `Japanese lifestyle photography, soft morning window light, gentle leaf shadows on plaster wall, natural oak and linen, airy film tones`.
+- **Prompt Keywords**: `Japanese Wabi-sabi lifestyle photography, warm oat micro-cement wall, Tyndall morning sunlight beams, gentle botanical window shadows, f/1.4 foreground branch bokeh, airy calm minimalism`.
 - **Avoid**: Heavy black shadows, ultra-saturated colors, giant discount bursts.
 
 ### `korean-creamy-ins` (韩系奶油 Ins 风)
@@ -47,7 +47,7 @@
 - **Visual & Lighting DNA**: Macro appetite appeal, rising steam/ice condensation/glossy drizzle, warm golden backlight, dark slate or sunlit bistro table.
 - **Palette Archetype**: Bg `#231710` or `#FBF4E9`; Accent `#D97724` / `#4E6E48`; Ink `#FDF7EE` or `#231710`.
 - **Typography & Layout**: Appetizing bold Song/sans title + warm badge (`新品 / 现萃`) + crisp ingredient callouts; `cinematic-poster` or `asymmetric-split`.
-- **Prompt Keywords**: `mouthwatering gourmet food photography, macro texture, rising steam and condensation droplets, warm golden rim backlight, shallow depth of field`.
+- **Prompt Keywords**: `mouthwatering gourmet food photography, macro 100mm f/2.8, 1/4000s frozen ice splash and rising steam droplets, warm golden rim backlight on dark wet slate, shallow depth of field`.
 - **Avoid**: Cold blue-tinted food lighting, flat overhead flash.
 
 ### `corporate-keynote-summit` (高端峰会 / 嘉宾演讲风)

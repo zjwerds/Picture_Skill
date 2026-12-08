@@ -7,7 +7,7 @@
 - **Visual & Lighting DNA**: Specular anodized metal & carbon reflections, volumetric cyan/violet rim light, dark studio void, crisp HUD hairlines.
 - **Palette Archetype**: Bg `#090B10`; Accent `#00E5FF` / `#B6FF2E` / `#7C5CFF`; Ink `#F1F5F9`.
 - **Typography & Layout**: Geometric/tech sans + monospace specs (`120Hz · 4nm`) + `1px` corner reticles; `hero-bottom-up` or `asymmetric-split`.
-- **Prompt Keywords**: `futuristic industrial design photography, dark anodized studio, razor-sharp cyan rim lighting, brushed titanium and glass reflections, sleek minimalism`.
+- **Prompt Keywords**: `futuristic industrial design photography, wide-angle single-point perspective grid, razor-sharp cyan laser beam slicing through 3D silver title strokes, brushed titanium reflections, disciplined dark void`.
 - **Avoid**: Muddy dark gray text on black, unreadable sci-fi HUD clutter.
 
 ### `pop-dopamine-bold` (多巴胺波普 / 街头潮酷)
@@ -15,7 +15,7 @@
 - **Visual & Lighting DNA**: Hard directional flash/sunlight, high-saturation color blocking, dynamic tilted angles, bold graphic stickers.
 - **Palette Archetype**: Bg `#FFE600` or `#1E40FF`; Accent `#FF2E8B` / `#111111`; Ink `#111111` or `#FFFFFF`.
 - **Typography & Layout**: Ultra-bold display sans + rotated pill badges (`NEW DROP`) + crisp black borders; `ecom-stage` or `brutalist-typo`.
-- **Prompt Keywords**: `high-energy studio pop photography, crisp hard flash shadow, vibrant color-blocked backdrop, dynamic tilted hero angle, ultra-sharp playful commercial shot`.
+- **Prompt Keywords**: `high-energy studio pop photography, 1/4000s frozen paint/liquid splash, crisp hard flash shadow, dynamic tilted hero angle, 70/25/5 bold color blocking`.
 - **Avoid**: Muddy midtones, timid small fonts, low contrast.
 
 ### `brutalist-typo-poster` (粗野主义大字报 / 强文案冲击)

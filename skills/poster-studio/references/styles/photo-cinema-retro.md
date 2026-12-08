@@ -7,7 +7,7 @@
 - **Visual & Lighting DNA**: 35mm film grain, anamorphic shallow depth of field, warm-cool split lighting (teal & amber / tungsten), atmospheric haze.
 - **Palette Archetype**: Bg `#0D0F12`; Accent `#E09F5A` / `#6A7B8C`; Ink `#F3EFE6`.
 - **Typography & Layout**: Wide-tracked cinematic title at bottom-third + compact film credit block (`STARRING / 2026`); `cinematic-poster`.
-- **Prompt Keywords**: `35mm cinema still, anamorphic lens bokeh, dramatic chiaroscuro rim light, subtle film grain, emotional storytelling portrait, clean lower third`.
+- **Prompt Keywords**: `35mm cinema still, anamorphic f/1.4 bokeh, f/1.4 foreground framing silhouette, dramatic warm-cool chiaroscuro rim light, subtle organic film grain, clean lower third for wide-tracked title`.
 - **Avoid**: Flat flash lighting, plastic airbrushed faces, text over eyes.
 
 ### `hk-90s-neon-retro` (王家卫港风霓虹)
@@ -15,7 +15,7 @@
 - **Visual & Lighting DNA**: 1990s Hong Kong cinema step-printed mood, emerald-teal shadows + warm crimson/amber neon glow, venetian blind shadows, analog grain.
 - **Palette Archetype**: Bg `#0F1A18`; Accent `#D93829` / `#E5A93B` / `#2D7D6F`; Ink `#F2E9D8`.
 - **Typography & Layout**: Bold condensed Hong Kong street-sign Song/Hei pairing + subtle film timestamp; `cinematic-poster` or `magazine-cover`.
-- **Prompt Keywords**: `1990s Wong Kar-wai Hong Kong cinema aesthetic, moody emerald and crimson neon reflections, venetian blind shadows, lush 35mm film grain, nostalgic night atmosphere`.
+- **Prompt Keywords**: `1990s Wong Kar-wai Hong Kong cinema aesthetic, step-printed neon motion blur, emerald-teal and crimson venetian blind light stripes, natural skin texture, lush 35mm film grain`.
 - **Avoid**: Sterile bright white studio lighting, overly clean corporate fonts.
 
 ### `film-noir-bw` (黑色电影 / 银盐黑白)

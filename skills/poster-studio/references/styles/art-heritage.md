@@ -7,7 +7,7 @@
 - **Visual & Lighting DNA**: Warm lantern/chiaroscuro light, celadon/lacquer/xuan-paper textures, architectural silhouette framing (moon gate, folding screen).
 - **Palette Archetype**: Bg `#F2ECE1` or `#17191A`; Accent `#B33A2B` / `#7A9A8B` / `#C59B5F`; Ink `#1E1D1B` or `#F2ECE1`.
 - **Typography & Layout**: Vertical Chinese brush calligraphy + carved vermilion seal stamp (`印章`); `oriental-scroll` archetype.
-- **Prompt Keywords**: `Neo-Chinese aesthetic, warm chiaroscuro lighting, celadon and lacquer textures, subtle mist, fine silk and stone surface, poetic editorial still life`.
+- **Prompt Keywords**: `Neo-Chinese editorial aesthetic, f/1.4 foreground osmanthus branch bokeh occlusion, celadon and lacquer podium, xuan paper texture, vertical brush calligraphy interwoven with soft mist, warm lantern chiaroscuro`.
 - **Avoid**: Tacky dragon/cloud clipart overload, oversaturated red-and-gold clichés.
 
 ### `song-ink-minimal` (宋代极简水墨)
@@ -39,7 +39,7 @@
 - **Visual & Lighting DNA**: 1920s symmetrical geometry, sunburst rays, stepped gold borders, velvet blacks and metallic highlights.
 - **Palette Archetype**: Bg `#0D1014`; Accent `#D4AF37` / `#145343`; Ink `#F5EED8`.
 - **Typography & Layout**: Symmetrical centered uppercase geometric display lettering + stepped gold corner rules; `luxury-centerpiece`.
-- **Prompt Keywords**: `1920s Art Deco luxury aesthetic, symmetrical golden sunburst lines, deep obsidian and emerald velvet backdrop, dramatic sculptural spotlight`.
+- **Prompt Keywords**: `1920s Art Deco luxury aesthetic, symmetrical golden sunburst lines, wet obsidian and emerald velvet backdrop, sculpted spot lighting, embossed metallic serif typography`.
 - **Avoid**: Casual rounded fonts, asymmetric messy clutter.
 
 ### `art-nouveau-mucha` (新艺术 / 穆夏风)

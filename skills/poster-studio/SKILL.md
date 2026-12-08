@@ -7,71 +7,53 @@ description: >-
   whenever the user asks to design, generate, or refine a poster from scratch or from
   reference photos, where the model autonomously selects the optimal style from a
   50-style tiered catalog, preserves and adapts the subject visually without cutouts,
-  designs style-matched integrated typography, and crafts engine-agnostic prompts
-  (invoking any available image model or delivering ready-to-use prompts).
+  designs style-matched integrated typography, and outputs strictly ONE high-craft
+  poster by default (saving tokens) using engine-agnostic viral commercial prompts.
 ---
 
 # Poster Studio
 
-An **engine-agnostic**, prompt-centric poster design studio. The agent acts as an **Art Director**: visually recognizing any reference subject, autonomously selecting the optimal aesthetic from a **50-style two-tier catalog**, designing **style-matched integrated typography** generated directly within the artwork, and outputting a cohesive prompt (and rendering it via whatever image generation capability is available when requested).
+An **engine-agnostic**, prompt-centric poster design studio. The agent acts as a **Commercial Art Director**: visually recognizing any reference subject, autonomously picking the optimal style from a **50-style two-tier catalog**, injecting high-converting spatial/optical visual hooks and **style-matched integrated typography**, and producing **strictly 1 finished poster** by default.
 
 ## Core Principles
 
-1. **Autonomous Style Selection — Never Default to Generic**: Select the best-fitting primary style (optionally accented 70/30) via Two-Stage Lazy Loading from [references/style-matrix.md](./references/style-matrix.md) based on subject category, audience, emotional tone, and input image colors.
-2. **Strict Token Hygiene**: Read **only** the Tier-1 index ([references/style-matrix.md](./references/style-matrix.md)) first, then read **only** the 1 (or at most 2) matching Tier-2 pack file(s) under `references/styles/`. **Never** load all 5 packs into context.
-3. **Engine-Agnostic Prompts**: Never lock the workflow to a single image backend. Craft complete, natural-language prompts that work across modern image models (Gemini / Nano Banana, GPT Image, Seedream / 即梦, Qwen-Image / 通义万相, Midjourney, Flux, etc.). Only add model-specific flags (like `--ar`) if the user explicitly requests a specific tool format.
-4. **Integrated Typography**: Text must be **generated together with the poster** so lettering form, brush/stroke weight, texture, perspective, and lighting harmonize with the overall visual style — never paste external flat system fonts.
-5. **Visual Subject Recognition Over Cutouts**: Never rely on background-removal cutouts. When reference photo(s) exist, visually inspect them first, identify defining physical traits (shape, label/logo, facial features, heterochromia, material, color), and instruct the image model to preserve identity while naturally adapting pose, lighting, shadows, and environment.
+1. **Strict Single-Output Discipline (单版直出，严禁多版浪费 Token)**:
+   - Default output is **STRICTLY ONE (1) poster**: select 1 best style, write 1 complete prompt, and invoke image generation **1 time** (producing 1 image).
+   - **NEVER** generate 2–3 versions, drafts, or multi-style comparisons unless the user explicitly asks for multiple options (e.g., `"出3版"` / `"生成2张对比"`).
+   - Keep replies concise: 2-line art direction note + final image / prompt. During visual check, accept the first output if it is solid; allow **at most 1** retry ONLY for fatal defects (garbled/wrong main title, distorted face/product, severe clipping).
+2. **Autonomous Style Selection & Strict Token Hygiene**: Read **only** the Tier-1 index ([references/style-matrix.md](./references/style-matrix.md)) first, pick 1 Primary Style (optional 30% accent), then read **only** the 1 matching Tier-2 pack under `references/styles/`. **Never** load all 5 packs at once.
+3. **Engine-Agnostic Prompts**: Never lock to a single backend. Write rich natural-language prompts that work across modern image models (Gemini / Nano Banana, GPT Image, Seedream / 即梦, Qwen-Image / 通义万相, Midjourney, Flux). Omit tool CLI flags (like `--ar`) unless requested.
+4. **Mandatory Viral Visual Hook (拒绝平庸 AI 味)**: Every poster prompt MUST combine **at least 1 Signature Visual Hook** from [references/prompt-engineering.md](./references/prompt-engineering.md) (Typography–Subject Interweaving, Foreground `f/1.4` Bokeh Depth, Spatial Interweaving, 3D Pop-Out Miniature, Frozen Kinetic Motion, or Optical Physics & Material Tension) with strict `70/25/5` color restraint.
+5. **Integrated Typography & Visual Subject Recognition**: Text is generated natively inside the poster (matching material, perspective, and lighting). For reference photos, inspect visually (`read_file`) and lock identity/details in the prompt instead of using cutouts.
 
 ---
 
 ## Workflow
 
 ### Step 1: Intake & Visual Subject Recognition
+1. Classify `product` / `portrait` / `object` / `concept` and pick target aspect ratio from [references/platform-specs.md](./references/platform-specs.md) (default `3:4`).
+2. If reference photo(s) exist, inspect via `read_file` to lock defining traits (product geometry, label cues, material; portrait face, eyes, hair, expression; pet markings/heterochromia).
+3. Distill copy into **1 punchy Hero Title** (`2–6` Chinese chars or `1–3` English words) + optional short `Subtitle` + optional micro `Tag`. Avoid prohibited Chinese ad-law absolutes (`最/第一/唯一/国家级`).
 
-1. **Classify Subject & Goal**: Identify `product` (商品/电商), `portrait` (人物/模特/嘉宾/IP), `object` (潮玩/美食/文创/数码/宠物/静物), or `concept` (活动/品牌/抽象主题), plus target platform/aspect ratio from [references/platform-specs.md](./references/platform-specs.md) (default `3:4`).
-2. **Recognize Reference Image(s)** *(if provided)*: Open the user's reference photo(s) with `read_file` and note exact visual anchors to lock in the prompt:
-   - Products: silhouette, packaging colors, label placement, material (glass, matte, brushed metal, fabric).
-   - Portraits / Pets: facial structure, eye colors/asymmetry, hairstyle/fur texture, expression, signature attire.
-3. **Refine Poster Copy**: Keep on-poster copy concise and hierarchical (`Hero Title`, optional `Short Subtitle`, optional `1–3 word Tag/Price`). Avoid prohibited Chinese ad-law absolutes (`最/第一/唯一/国家级`).
+### Step 2: Two-Stage Autonomous Style Selection
+1. Read [references/style-matrix.md](./references/style-matrix.md) -> choose **1 Primary Style ID** (+ optional 30% Secondary Accent).
+2. Read **ONLY** the matching pack under `references/styles/` to retrieve palette, lighting DNA, typography form, and optical keywords.
 
-### Step 2: Autonomous Style Selection (Two-Stage Lazy Loading)
+### Step 3: Craft One High-Craft Poster Prompt
+Consult [references/prompt-engineering.md](./references/prompt-engineering.md) (and [references/subject-playbooks.md](./references/subject-playbooks.md) / [references/layout-and-typography.md](./references/layout-and-typography.md) as needed) to assemble **1 cohesive prompt** featuring:
+- Aspect ratio + chosen aesthetic;
+- Subject description (or reference-image identity lock + natural scene/lighting adaptation);
+- At least **1 Viral Visual Hook** + `70/25/5` palette + real optical/lens depth;
+- **Integrated Typography**: exact quoted text (`"主标题"`), lettering material/style, spatial layering or clean contrast zone, and zero-gibberish guardrail.
 
-1. **Tier-1 Routing**: Read [references/style-matrix.md](./references/style-matrix.md) and choose **1 Primary Style ID** (and optional 30% Secondary Accent) from the 50-style catalog.
-2. **Tier-2 Recipe Fetch**: Read **ONLY** the matching pack file(s) under `references/styles/` listed in that row's `Pack` column.
-3. **Art Direction Summary**: Briefly establish:
-   - Selected style(s) + 1-sentence rationale tied to the subject.
-   - Color palette, lighting & material mood, composition archetype, and style-matched typography form.
-
-### Step 3: Prompt & Art Direction Crafting
-
-Consult [references/prompt-engineering.md](./references/prompt-engineering.md) (and [references/subject-playbooks.md](./references/subject-playbooks.md) / [references/layout-and-typography.md](./references/layout-and-typography.md) as needed) to assemble one cohesive, detailed poster prompt combining:
-- Aspect ratio & overall poster genre/aesthetic;
-- Subject description (or strict reference-image identity lock + natural lighting/environment adaptation);
-- Composition, focal hierarchy, negative space, and atmosphere;
-- **Integrated Typography Directive**: exact quoted text (`"主标题"`, `"副标题"`), lettering style/material (e.g., brushed ink calligraphy, embossed foil serif, neon glass, stitched felt, bold condensed grotesque), placement zone, and contrast against backdrop.
-
-### Step 4: Generate or Deliver Prompt (+ Visual Check)
-
-- **If an image generation tool is available and the user wants the image generated**:
-  1. Invoke the available image generation tool/subagent with the crafted prompt (and reference image path if supplied).
-  2. Visually inspect the generated image via `read_file` for: subject identity fidelity, legible accurate Chinese/English lettering, unobstructed eyes/faces/product labels, coherent lighting, and overall poster craft. Refine and regenerate once if major defects appear.
-  3. Deliver the final image along with the prompt used and a brief style note.
-- **If the user asks for prompts only, or if no image generation backend is available/healthy**:
-  - Present the complete, copy-paste-ready prompt clearly (plus chosen style, aspect ratio, and brief usage notes) so the user can run it in any image model immediately.
+### Step 4: Generate 1 Output (or Deliver Prompt) & Quick Check
+- **If an image model is available and the user wants a rendered poster**: invoke it **once** for **1 image**, inspect via `read_file` (subject fidelity, legible quoted text, unobstructed face/label, cohesive mood), retry at most once ONLY for fatal defects, then deliver.
+- **If prompts-only is requested or no image backend is available/healthy**: deliver the single complete ready-to-use prompt clearly with chosen style and aspect ratio.
 
 ---
 
 ## Bundled References
 
-- **Tier-1 Style Index & Quick-Router (50 Styles)**: [references/style-matrix.md](./references/style-matrix.md)
-- **Tier-2 Style Recipe Packs** *(read ONLY the chosen pack)*:
-  - [references/styles/commercial-lifestyle.md](./references/styles/commercial-lifestyle.md)
-  - [references/styles/art-heritage.md](./references/styles/art-heritage.md)
-  - [references/styles/photo-cinema-retro.md](./references/styles/photo-cinema-retro.md)
-  - [references/styles/tactile-surreal-3d.md](./references/styles/tactile-surreal-3d.md)
-  - [references/styles/subculture-illustration.md](./references/styles/subculture-illustration.md)
-- **Subject Recognition & Adaptation Playbooks**: [references/subject-playbooks.md](./references/subject-playbooks.md)
-- **Composition Archetypes & Integrated Typography**: [references/layout-and-typography.md](./references/layout-and-typography.md)
-- **Platform Aspect Ratios & Safe Zones**: [references/platform-specs.md](./references/platform-specs.md)
-- **Engine-Agnostic Prompt Formulas**: [references/prompt-engineering.md](./references/prompt-engineering.md)
+- **Tier-1 Style Index (50 Styles)**: [references/style-matrix.md](./references/style-matrix.md)
+- **Tier-2 Style Packs** *(read ONLY the chosen pack)*: [commercial-lifestyle.md](./references/styles/commercial-lifestyle.md) · [art-heritage.md](./references/styles/art-heritage.md) · [photo-cinema-retro.md](./references/styles/photo-cinema-retro.md) · [tactile-surreal-3d.md](./references/styles/tactile-surreal-3d.md) · [subculture-illustration.md](./references/styles/subculture-illustration.md)
+- **Playbooks, Composition, Specs & Prompts**: [subject-playbooks.md](./references/subject-playbooks.md) · [layout-and-typography.md](./references/layout-and-typography.md) · [platform-specs.md](./references/platform-specs.md) · [prompt-engineering.md](./references/prompt-engineering.md)
