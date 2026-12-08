@@ -1,7 +1,7 @@
-# Aesthetic Style Master Index (120 Styles — Tier-1 Bold Spectrum Router)
+# Aesthetic Style Master Index (150 Styles — Tier-1 Bold Spectrum Router)
 
 > **Bold Spectrum & Lazy-Load Protocol**:
-> 1. **Break Mode Collapse**: Never default mechanically to `minimal-luxury` or `editorial-magazine`. Every 3-choice proposal MUST span a Bold Spectrum: **Option 1 (Commercial Craft)** + **Option 2 (Unexpected Medium Shift)** + **Option 3 (Wildcard Subversion from Packs 11–12 or wild twist)**.
+> 1. **Break Mode Collapse**: Never default mechanically to `minimal-luxury` or `editorial-magazine`. Every 3-choice proposal MUST span a Bold Spectrum: **Option 1 (Commercial Craft)** + **Option 2 (Unexpected Medium Shift)** + **Option 3 (Wildcard Subversion from Packs 11–15 or wild twist)**.
 > 2. **Lazy Load**: Pick 1 Style ID below, then read **ONLY** its single matching pack under `references/styles/`. Never load multiple packs.
 
 ---
@@ -10,20 +10,20 @@
 
 | Subject / Domain | Commercial, Cross-Medium & Wildcard Candidate Styles (Span Multiple Packs) |
 | :--- | :--- |
-| **Luxury / Perfume / Skincare / Jewelry** | `minimal-luxury` (01) · `cloisonne-enamel-goldwire` (12) · `liminal-poolcore-uncanny` (12) · `ebru-water-marbling` (12) · `wet-plate-tintype-1850s` (11) · `glassmorphism-refraction` (08) · `cyanotype-blueprint-photo` (05) |
-| **Fashion / Beauty / KOL Portraits** | `editorial-magazine` (01) · `direct-flash-paparazzi` (06) · `chinese-90s-calendar-dream` (12) · `inflatable-chrome-foil` (12) · `hk-90s-neon-retro` (06) · `torn-paper-collage` (07) · `acid-etched-brushed-steel` (12) |
-| **Pets / Animals (Cats, Dogs, Wildlife)** | `wes-anderson-symmetry` (06) · `cctv-fisheye-nightcam` (11) · `blister-pack-starter-toy` (11) · `ikea-assembly-manual` (11) · `stone-ink-rubbing` (12) · `needle-felt-plush` (07) · `classical-oil-baroque` (04) · `ukiyo-e-woodblock` (03) |
-| **E-Commerce Promo / Flash Sale / SKU** | `ecommerce-conversion` (01) · `blister-pack-starter-toy` (11) · `inflatable-chrome-foil` (12) · `surreal-miniature` (08) · `vintage-matchbox-label` (05) · `thermal-receipt-dither` (11) · `pop-dopamine-bold` (10) |
-| **Tea / Liquor / Heritage / Hanfu / Gifts** | `guochao-neo-chinese` (03) · `chinese-shadow-puppetry` (12) · `cloisonne-enamel-goldwire` (12) · `stone-ink-rubbing` (12) · `gilded-qinglv-landscape` (03) · `song-ink-minimal` (03) · `layered-papercut` (07) |
-| **3C Electronics / AI / Hardware / Gaming** | `cyber-tech-futurism` (09) · `sem-electron-microscope` (11) · `motorsport-f1-telemetry` (11) · `acid-etched-brushed-steel` (12) · `redacted-classified-dossier` (11) · `technical-patent-blueprint` (05) · `cross-section-cutaway` (08) |
-| **Food / Coffee / Beverages / Bakery** | `warm-food-editorial` (01) · `vintage-lambeth-cake` (12) · `thermal-receipt-dither` (11) · `showa-retro-japan` (03) · `claymation-stopmotion` (07) · `mediterranean-sun-drenched` (02) · `ugly-cute-doodle` (10) |
-| **Home / Lifestyle / Books / Stationery** | `japanese-clean-lifestyle` (02) · `nordic-hygge-cozy` (02) · `dark-academia-library` (02) · `ceramic-porcelain-crackle` (07) · `ebru-water-marbling` (12) · `braille-stipple-dotmatrix` (12) · `korean-creamy-ins` (02) |
-| **Cinema / Music / Indie Events / Drops** | `film-cinematic-portrait` (06) · `vinyl-sleeve-ringwear` (11) · `airline-safety-hazard` (11) · `redacted-classified-dossier` (11) · `city-pop-80s` (09) · `psychedelic-60s-groove` (09) · `tarot-esoteric-gold` (10) |
-| **Design Objects / Exhibitions / Keynotes** | `swiss-bauhaus-grid` (01) · `gallery-object-sculpture` (01) · `braille-stipple-dotmatrix` (12) · `liminal-poolcore-uncanny` (12) · `de-stijl-mondrian` (04) · `victorian-steel-engraving` (05) · `thermal-infrared-vision` (08) |
+| **Luxury / Perfume / Skincare / Jewelry** | `minimal-luxury` (01) · `kintsugi-gold-repair` (13) · `mother-of-pearl-lacquer` (13) · `murano-blown-glass` (13) · `liminal-poolcore-uncanny` (12) · `amber-resin-specimen` (13) · `prism-kaleidoscope-refract` (15) |
+| **Fashion / Beauty / KOL Portraits** | `editorial-magazine` (01) · `kpop-concept-studio-gloss` (15) · `film-contact-sheet` (15) · `aerochrome-infrared-pink` (15) · `direct-flash-paparazzi` (06) · `soviet-constructivism` (14) · `icm-motion-blur-painterly` (15) |
+| **Pets / Animals (Cats, Dogs, Wildlife)** | `wes-anderson-symmetry` (06) · `cctv-fisheye-nightcam` (11) · `blister-pack-starter-toy` (11) · `ikea-assembly-manual` (11) · `ligne-claire-belgian` (14) · `snowglobe-terrarium-dome` (15) · `colored-pencil-editorial` (14) · `stone-ink-rubbing` (12) |
+| **E-Commerce Promo / Flash Sale / SKU** | `ecommerce-conversion` (01) · `knolling-flatlay-grid` (15) · `holographic-lenticular-foil` (15) · `blister-pack-starter-toy` (11) · `inflatable-chrome-foil` (12) · `soviet-constructivism` (14) · `terrazzo-architectural-stone` (13) |
+| **Tea / Liquor / Heritage / Hanfu / Gifts** | `guochao-neo-chinese` (03) · `kintsugi-gold-repair` (13) · `mother-of-pearl-lacquer` (13) · `silk-brocade-jacquard` (13) · `indigo-shibori-calico` (13) · `chinese-shadow-puppetry` (12) · `cloisonne-enamel-goldwire` (12) |
+| **3C Electronics / AI / Hardware / Gaming** | `cyber-tech-futurism` (09) · `knolling-flatlay-grid` (15) · `moebius-scifi-ink` (14) · `sem-electron-microscope` (11) · `motorsport-f1-telemetry` (11) · `architectural-maquette-model` (15) · `holographic-lenticular-foil` (15) |
+| **Food / Coffee / Beverages / Bakery** | `warm-food-editorial` (01) · `chalkboard-bistro-lettering` (14) · `azulejo-ceramic-tile` (13) · `vintage-lambeth-cake` (12) · `midcentury-gouache-book` (14) · `thermal-receipt-dither` (11) · `murano-blown-glass` (13) |
+| **Home / Lifestyle / Books / Stationery** | `japanese-clean-lifestyle` (02) · `wood-marquetry-inlay` (13) · `indigo-shibori-calico` (13) · `colored-pencil-editorial` (14) · `terrazzo-architectural-stone` (13) · `paper-quilling-sculpture` (13) · `soft-pastel-chalk-grain` (14) |
+| **Cinema / Music / Indie Events / Drops** | `film-cinematic-portrait` (06) · `film-contact-sheet` (15) · `aerochrome-infrared-pink` (15) · `pinhole-vignette-dream` (15) · `op-art-optical-illusion` (14) · `vintage-manga-screentone` (14) · `vinyl-sleeve-ringwear` (11) |
+| **Design Objects / Exhibitions / Keynotes** | `swiss-bauhaus-grid` (01) · `architectural-maquette-model` (15) · `bauhaus-photomontage` (14) · `op-art-optical-illusion` (14) · `soviet-constructivism` (14) · `braille-stipple-dotmatrix` (12) · `kintsugi-gold-repair` (13) |
 
 ---
 
-## Part 2: Complete 120-Style Master Index
+## Part 2: Complete 150-Style Master Index
 
 | # | Style ID | 中文名 | 媒介 / 核心特征 | Pack |
 | :-: | :--- | :--- | :--- | :--- |
@@ -147,3 +147,33 @@
 | 118 | `liminal-poolcore-uncanny` | 阈限空间 / 池核梦核诡谲极简 | 空旷白瓷砖泳池、微过曝冷天光、孤寂水影 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
 | 119 | `acid-etched-brushed-steel` | 强酸蚀刻拉丝不锈钢工业风 | 强酸蚀刻凹纹、钢印编号、冷冽拉丝金属光 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
 | 120 | `braille-stipple-dotmatrix` | 盲文凸点 / 精密半调点彩雕塑 | 凸起盲文点阵、疏密网点浮雕、侧光微阴影 | [12-cult-craft-subversion.md](./styles/12-cult-craft-subversion.md) |
+| 121 | `kintsugi-gold-repair` | 金缮残缺美学 / 碎瓷金脉 | 黑陶素瓷裂纹、24K金粉漆缝、斜光微浮雕 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 122 | `mother-of-pearl-lacquer` | 螺钿黑漆画 / 贝母流光 | 镜面黑大漆底、青紫幻彩贝母镶嵌流光 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 123 | `indigo-shibori-calico` | 蓝印花布 / 扎染棉麻禅意 | 粗棉麻织纹、天然靛蓝晕染、静谧留白 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 124 | `paper-quilling-sculpture` | 衍纸立体雕塑 / 卷纸浮雕 | 竖立窄纸条卷曲绕花、侧光纸脊投影 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 125 | `murano-blown-glass` | 穆拉诺吹制琉璃 / 糖果玻璃 | 手工螺旋彩璃、糖果通透质感、光斑焦散 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 126 | `amber-resin-specimen` | 琥珀树脂封存 / 永恒标本 | 逆光蜂蜜琥珀封存块、悬浮微气泡切面 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 127 | `azulejo-ceramic-tile` | 葡萄牙蓝白瓷砖 / 手绘釉砖墙 | 钴蓝手绘釉砖、窑变瓷釉反光、阳光网格 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 128 | `wood-marquetry-inlay` | 细木镶嵌 / 拼花木艺画 | 胡桃木枫木实木皮精密拼花、天然木纹走势 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 129 | `terrazzo-architectural-stone` | 水磨石拼块 / 意式建筑石材 | 抛光矿物石板、陶红墨绿碎石块、硬朗日光 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 130 | `silk-brocade-jacquard` | 宋锦织金 / 提花丝绸挂毯 | 传统提花暗纹织锦、缠金丝线折光褶皱 | [13-oriental-luxury-craft.md](./styles/13-oriental-luxury-craft.md) |
+| 131 | `soviet-constructivism` | 构成主义 / 激进红黑斜切 | 1920s斜切红黑几何楔形、粗黑体、蒙太奇 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 132 | `op-art-optical-illusion` | 欧普艺术 / 视错觉几何波纹 | 黑白高反差波动条纹、视错觉立体起伏 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 133 | `ligne-claire-belgian` | 法比清线漫画 Ligne Claire | 均粗黑线轮廓、纯净平涂色块、清晰建筑感 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 134 | `moebius-scifi-ink` | 莫比乌斯科幻手绘 / 精细排线 | 极细钢笔点线、粉彩异星巨石沙漠、史诗感 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 135 | `vintage-manga-screentone` | 复古黑白网点漫画 / 剧画风 | G笔刷粗黑线、黑白网点纸阴影、速度线 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 136 | `colored-pencil-editorial` | 彩铅细密排线 / 文艺手绘 | 棉纸肌理叠加彩铅笔触、手作笔压温润感 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 137 | `soft-pastel-chalk-grain` | 粉彩棒 / 颗粒粉质艺术画 | 砂纸粉质晕染、饱满颗粒笔触、温柔光晕 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 138 | `bauhaus-photomontage` | 包豪斯摄影蒙太奇 | 黑白裁剪照与红黄蓝几何圆弧垂直交错 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 139 | `midcentury-gouache-book` | 50s 中世纪水粉插画书封 | 几何抽象简化造型、哑光水粉叠色、复古暖调 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 140 | `chalkboard-bistro-lettering` | 手绘黑板粉笔艺术 / 复古咖啡牌 | 哑光石板粉笔灰痕、彩粉手写装饰画框字 | [14-avantgarde-graphic-print.md](./styles/14-avantgarde-graphic-print.md) |
+| 141 | `aerochrome-infrared-pink` | 柯达红外胶片 / 绯红异星世界 | 绿植变炽热绯红粉紫、深青天穹、胶片诡谲感 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 142 | `film-contact-sheet` | 暗房胶片印样 / 多格序列底片 | 35mm齿孔序列小格、橙色编号、红蜡笔圈选 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 143 | `architectural-maquette-model` | 白卡纸与轻木建筑微缩模型 | 泡沫板与轻木条手工体块、低角度斜阳投影 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 144 | `knolling-flatlay-grid` | 强迫症 90° 平铺拆解 Knolling | 严格90度垂直俯拍、平行网格等距陈列万物 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 145 | `icm-motion-blur-painterly` | 意图相机晃动 / 抽象流动摄影 ICM | 1/4s垂直慢门拖影拉丝、清晰眼神定格反差 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 146 | `prism-kaleidoscope-refract` | 棱镜折射分身 / 光学迷离 | 镜头前水晶棱镜分光、局部彩虹炫光重影 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 147 | `snowglobe-terrarium-dome` | 玻璃生态瓶 / 水晶雪球微观 | 吹制玻璃罩微缩苔藓花境、弧面折射反光 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 148 | `pinhole-vignette-dream` | 针孔相机暗角 / 梦境漏光 | 深邃边缘暗角、高光柔晕、暖琥珀边缘漏光 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 149 | `holographic-lenticular-foil` | 镭射全息光栅 / 幻彩卡面 | 斜向七彩镭射金属卡面、光栅微条纹与编号 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
+| 150 | `kpop-concept-studio-gloss` | K-Pop 概念大片 / 视觉偶像棚拍 | 首尔高定棚拍冷暖色片分裂光、锐利眼神高光 | [15-experimental-photo-models.md](./styles/15-experimental-photo-models.md) |
